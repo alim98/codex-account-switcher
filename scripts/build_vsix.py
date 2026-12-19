@@ -67,7 +67,7 @@ repo_url = repo.get("url", "") if isinstance(repo, dict) else repo
 m = re.match(r"(?:git\+)?https://github\.com/([^/]+)/([^/.]+)", repo_url or "")
 img = re.compile(r"!\[([^\]]*)\]\((?!https?://)([^)]+)\)")
 if m:
-    base = f"https://raw.githubusercontent.com/{m.group(1)}/{m.group(2)}/HEAD/"
+    base = f"https://raw.githubusercontent.com/{m.group(1)}/{m.group(2)}/main/"
     readme = img.sub(lambda g: f"![{g.group(1)}]({base}{g.group(2)})", readme)
 elif img.search(readme):
     print("WARNING: no GitHub repository in package.json; relative README images were left out of the vsix")
