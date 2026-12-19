@@ -1,0 +1,118 @@
+{
+  "name": "codex-account-switcher",
+  "displayName": "Account Switcher for Codex: Multiple Logins & Usage",
+  "description": "Switch between work, school and personal Codex logins in one click from the status bar, and see each account's 5-hour and weekly usage. Local only. Not affiliated with OpenAI.",
+  "version": "0.2.0",
+  "publisher": "AliMikaeili",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "AI",
+    "Other"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "extensionKind": [
+    "workspace"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "codexSwitcher.switch",
+        "title": "Switch Account",
+        "category": "Codex Switcher"
+      },
+      {
+        "command": "codexSwitcher.next",
+        "title": "Switch to Next Saved Account",
+        "category": "Codex Switcher"
+      },
+      {
+        "command": "codexSwitcher.add",
+        "title": "Add Account (login)",
+        "category": "Codex Switcher"
+      },
+      {
+        "command": "codexSwitcher.saveCurrent",
+        "title": "Save Current Login as Account",
+        "category": "Codex Switcher"
+      },
+      {
+        "command": "codexSwitcher.rename",
+        "title": "Rename Account",
+        "category": "Codex Switcher"
+      },
+      {
+        "command": "codexSwitcher.remove",
+        "title": "Remove Account",
+        "category": "Codex Switcher"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "codexSwitcher.next",
+        "key": "ctrl+alt+shift+n",
+        "mac": "cmd+alt+shift+n"
+      }
+    ],
+    "configuration": {
+      "title": "Account Switcher for Codex",
+      "properties": {
+        "codexSwitcher.codexHome": {
+          "type": "string",
+          "default": "",
+          "description": "Codex home folder. Empty = $CODEX_HOME or ~/.codex."
+        },
+        "codexSwitcher.loginCommand": {
+          "type": "string",
+          "default": "",
+          "description": "Command run in a terminal to log in a new account. Empty = the codex binary bundled with the Codex extension, with `login --device-auth`."
+        },
+        "codexSwitcher.afterSwitch": {
+          "type": "string",
+          "enum": [
+            "restartExtensionHost",
+            "reloadWindow",
+            "ask",
+            "none"
+          ],
+          "default": "restartExtensionHost",
+          "description": "What to do after switching so the Codex extension picks up the new login."
+        }
+      }
+    }
+  },
+  "author": "Ali Mikaeili",
+  "keywords": [
+    "codex",
+    "openai",
+    "chatgpt",
+    "codex account",
+    "multiple accounts",
+    "multi-account",
+    "account switcher",
+    "switch account",
+    "profiles",
+    "login",
+    "usage",
+    "rate limit",
+    "status bar"
+  ],
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#4F46E5",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alim98/codex-account-switcher"
+  },
+  "bugs": {
+    "url": "https://github.com/alim98/codex-account-switcher/issues"
+  },
+  "homepage": "https://github.com/alim98/codex-account-switcher#readme"
+}
