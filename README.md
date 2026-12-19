@@ -22,7 +22,7 @@ This extension saves each login once and puts the active account, and its usage,
 
 1. **Install this extension:** open the Extensions view (`Ctrl+Shift+X`, `Cmd+Shift+X` on macOS), search for
    **Account Switcher for Codex** and click **Install**. Or press `Ctrl+P` and run
-   `ext install AliMikaeili.codex-account-switcher`.
+   `ext install AliMikaeili.account-switcher-for-codex`.
 2. Make sure the official **Codex** extension is installed and you are signed in as usual.
 3. Click `Codex: …` in the status bar → **Save current login…** and give it a name, for example `work`.
 4. Click it again → **Add account (log in)…**. Open the link shown in the terminal, sign in with your

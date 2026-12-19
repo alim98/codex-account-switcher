@@ -1,5 +1,5 @@
 {
-  "name": "codex-account-switcher",
+  "name": "account-switcher-for-codex",
   "displayName": "Account Switcher for Codex: Multiple Logins & Usage",
   "description": "Switch between work, school and personal Codex logins in one click from the status bar, and see each account's 5-hour and weekly usage. Local only. Not affiliated with OpenAI.",
   "version": "0.2.0",
